@@ -1,0 +1,7 @@
+﻿openai
+gradio
+python-dotenv
+PyMuPDF
+pandas
+scikit-learn
+requests
